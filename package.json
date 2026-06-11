@@ -34,8 +34,7 @@
     "devDependencies": {
         "@eslint/eslintrc": "^3",
         "@storybook/addon-styling-webpack": "^3.0.0",
-        "@storybook/nextjs": "^10.3.6",
-        "storybook": "^10.4.3",
+        "@storybook/nextjs": "^7.0.14",
         "@tailwindcss/postcss": "^4",
         "@types/node": "^20",
         "@types/react": "^19",
@@ -43,6 +42,7 @@
         "eslint": "^9",
         "eslint-config-next": "15.5.2",
         "sass-embedded": "^1.93.2",
+        "storybook": "^10.4.3",
         "tailwindcss": "^4",
         "typescript": "^5"
     }
