@@ -1,0 +1,19 @@
+:root {
+  --primary-range: rgb(33, 155, 255);
+  --primary: #0069bf;
+  --primary-shadow: #004a8b;
+  --secondary: #00bf06;
+  --secondary-shadow: #008b04;
+  --text-main: #e4e6eb;
+  --text-secondary: #b0b3b8;
+  --success: #28a745;
+  --success-shadow: #1c7a34;
+  --danger: #dc3545;
+  --danger-shadow: #a71d2a;
+
+  // Z-Index
+  --z-index-blank-screen: 9999;
+  --z-index-modal: 1002;
+  --z-index-loading-screen: 1000;
+  --z-index-player-turn: 998;
+}

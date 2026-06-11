@@ -1,0 +1,606 @@
+APP_TEMPLATE GEBRUIK CHECKLIST - NIEUWE APP MAKEN
+
+Gebruik dit bestand elke keer wanneer je een nieuwe app maakt vanaf de app_template repo.
+
+============================================================
+0. TEMPLATE OPSCHONEN / CONTROLEREN
+============================================================
+
+Als je de template-cleanup nog moet uitvoeren op Windows PowerShell:
+
+1. Zet dit bestand in je repo-root:
+   apply_app_template_cleanup_fixed_v2.ps1
+
+2. Open PowerShell en ga naar je repo:
+
+   cd C:\xampp\htdocs\app_template
+
+3. Sta het script tijdelijk toe:
+
+   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+4. Voer het script uit:
+
+   .\apply_app_template_cleanup_fixed_v2.ps1
+
+5. Daarna:
+
+   npm install
+   npm run lint
+   npm run build
+
+Als je Git Bash gebruikt, kun je het .sh script gebruiken:
+
+   bash ./apply_app_template_cleanup.sh
+
+Gebruik GEEN chmod in normale Windows CMD of PowerShell.
+
+
+============================================================
+1. NIEUWE APP MAKEN VANAF TEMPLATE
+============================================================
+
+Optie A: map kopiëren
+
+1. Kopieer de template-map.
+2. Hernoem de map naar je nieuwe appnaam.
+3. Open de nieuwe map in VS Code.
+4. Verwijder eventueel oude git-history als je een compleet nieuwe repo wilt:
+
+   rmdir /s /q .git
+
+5. Maak een nieuwe git repo:
+
+   git init
+   git add .
+   git commit -m "Initial commit from app template"
+
+
+Optie B: GitHub template gebruiken
+
+1. Open de app_template repo op GitHub.
+2. Klik op "Use this template".
+3. Maak een nieuwe repo aan.
+4. Clone de nieuwe repo lokaal.
+
+
+============================================================
+2. PROJECTNAAM AANPASSEN
+============================================================
+
+Bestanden:
+- package.json
+- package-lock.json
+
+Pas aan:
+- "name": "app-template"
+
+Voorbeeld:
+- "name": "bondito-partyquiz"
+- "name": "my-fitness-app"
+- "name": "ski-trainer"
+
+Daarna:
+
+   npm install
+
+
+============================================================
+3. CAPACITOR APP-ID EN APP-NAAM AANPASSEN
+============================================================
+
+Bestand:
+- capacitor.config.ts
+
+Pas aan:
+- appId
+- appName
+
+Voorbeeld:
+
+   appId: "com.mvz.skitrainer"
+   appName: "Ski Trainer"
+
+Belangrijk:
+- appId moet uniek zijn.
+- Gebruik lowercase.
+- Gebruik punten tussen onderdelen.
+- Verander dit voordat je Android/iOS builds serieus gaat gebruiken.
+
+Goede voorbeelden:
+- com.mvz.skitrainer
+- com.bondito.partyquiz
+- com.jouwbedrijf.jouwapp
+
+
+============================================================
+4. APP METADATA AANPASSEN
+============================================================
+
+Bestand:
+- src/app/layout.tsx
+
+Pas aan:
+- metadata.title
+- metadata.description
+- apple-mobile-web-app-title
+- html lang
+
+Voorbeeld:
+
+   title: "Ski Trainer"
+   description: "Train je ski-techniek met handige oefeningen."
+
+Als je app Nederlands is:
+
+   <html lang="nl">
+
+
+============================================================
+5. MANIFEST AANPASSEN
+============================================================
+
+Bestand:
+- src/app/manifest.json
+
+Pas aan:
+- short_name
+- name
+- theme_color
+- background_color
+
+Voorbeeld:
+
+   "short_name": "SkiTrainer"
+   "name": "Ski Trainer"
+   "theme_color": "#111827"
+   "background_color": "#111827"
+
+
+============================================================
+6. ICONS EN LOGO'S VERVANGEN
+============================================================
+
+Mappen:
+- public/favicon/
+- public/assets/
+
+Vervang minimaal:
+- favicon.ico
+- favicon.svg
+- favicon-96x96.png
+- apple-touch-icon.png
+- android-chrome-192x192.png
+- android-chrome-512x512.png
+
+Controleer ook:
+- public/assets/logo.png
+- public/assets/background.png
+- oude app-afbeeldingen
+
+Belangrijk:
+- Gebruik geen iconen/logo's van vorige apps.
+- Controleer of oude namen zoals Bondito of DrinkParty nergens meer voorkomen.
+
+
+============================================================
+7. HOMEPAGE AANPASSEN
+============================================================
+
+Bestand:
+- src/app/page.tsx
+
+Vervang de template-homepage door de echte homepage van je nieuwe app.
+
+Verwijder placeholder teksten zoals:
+- App Template
+- Replace this page
+- Update branding
+- Remove optional modules
+
+Controleer:
+- imports
+- knoppen
+- routes
+- afbeeldingen
+- tekst
+- styling
+
+
+============================================================
+8. ROUTES AANPASSEN
+============================================================
+
+Map:
+- src/app/
+
+Verwijder routes die je nieuwe app niet gebruikt.
+
+Voorbeelden:
+- src/app/settings
+- src/app/store
+- src/app/punishments
+- src/app/players
+- src/app/rules
+- src/app/game
+- src/app/games
+
+Maak daarna je nieuwe routes aan.
+
+Voorbeelden:
+- src/app/onboarding/page.tsx
+- src/app/dashboard/page.tsx
+- src/app/settings/page.tsx
+- src/app/profile/page.tsx
+
+
+============================================================
+9. COMPONENTEN OPSCHONEN
+============================================================
+
+Map:
+- src/components/
+
+Bewaar algemene componenten:
+- Button
+- BaseButton
+- Modal
+- Input
+- LoadingScreen
+- BlankScreen
+- PageHeader
+- ScrollFade
+
+Verwijder oude app-specifieke componenten:
+- Drink
+- Punishment
+- Player
+- Question
+- GameCard
+- PremiumCard
+- oude logo componenten
+
+Na verwijderen:
+
+   npm run lint
+
+
+============================================================
+10. STORES OPSCHONEN
+============================================================
+
+Map:
+- src/stores/
+
+Bewaar algemene stores:
+- loadingStore
+- configStore
+- settingsStore
+
+Verwijder stores die bij oude apps horen:
+- playersStore
+- gameStore
+- punishmentStore
+- questionsStore
+- scoreStore
+- premiumStore
+
+
+============================================================
+11. PROVIDERS CONTROLEREN
+============================================================
+
+Map:
+- src/providers/
+
+Waarschijnlijk bewaren:
+- ThemeProvider
+
+Optioneel:
+- IAPProvider
+
+Als je geen in-app purchases gebruikt:
+1. Verwijder IAPProvider uit src/app/ClientApplication.tsx.
+2. Verwijder src/providers/IAPProvider.tsx.
+3. Verwijder cordova-plugin-purchase uit package.json:
+
+   npm uninstall cordova-plugin-purchase
+
+Als je wel in-app purchases gebruikt:
+- Pas product IDs aan.
+- Pas productnamen aan.
+- Controleer App Store / Google Play product IDs.
+
+
+============================================================
+12. DEPENDENCIES CONTROLEREN
+============================================================
+
+Bestand:
+- package.json
+
+Controleer of je deze nodig hebt:
+- canvas-confetti
+- @types/canvas-confetti
+- cordova-plugin-purchase
+- framer-motion
+- react-icons
+- @capacitor/device
+- @capacitor/screen-orientation
+- @capacitor-community/safe-area
+
+Verwijder ongebruikte packages:
+
+   npm uninstall package-naam
+
+Voorbeeld:
+
+   npm uninstall canvas-confetti @types/canvas-confetti
+
+Daarna:
+
+   npm install
+   npm run lint
+   npm run build
+
+
+============================================================
+13. THEMA EN KLEUREN AANPASSEN
+============================================================
+
+Bestanden:
+- src/app/globals.css
+- src/styles/others/_variables.scss
+
+Pas aan:
+- primary color
+- background color
+- text color
+- light theme
+- dark theme
+
+Controleer of oude kleuren nog nodig zijn:
+- red-custom
+- purple-dark-custom
+- yellow-light-custom
+- brown-custom
+
+
+============================================================
+14. ENVIRONMENT VARIABLES
+============================================================
+
+Bestand:
+- .env.example
+
+Maak lokaal:
+
+   copy .env.example .env
+
+Of in PowerShell:
+
+   Copy-Item .env.example .env
+
+Belangrijk:
+- Commit nooit .env.
+- Commit alleen .env.example.
+- Zet geen API keys of secrets in GitHub.
+
+
+============================================================
+15. ANDROID EN IOS AANPASSEN
+============================================================
+
+Controleer:
+- android/
+- ios/
+
+Pas aan:
+- app naam
+- package name
+- bundle identifier
+- icons
+- splash screen
+- permissions
+- store instellingen
+
+Daarna:
+
+   npm run build-android
+   npm run build-ios
+
+
+============================================================
+16. OUDE APP-NAMEN ZOEKEN
+============================================================
+
+PowerShell:
+
+   Select-String -Path "src\**\*","public\**\*","package.json","capacitor.config.ts" -Pattern "Bondito","bondito","Most Likely","mostlikelyto","DrinkParty","drinkparty" -CaseSensitive:$false
+
+Git Bash:
+
+   grep -R "Bondito\|bondito\|Most Likely\|mostlikelyto\|DrinkParty\|drinkparty" -n src public package.json capacitor.config.ts || true
+
+Alles wat je vindt:
+- vervangen door nieuwe appnaam
+- of verwijderen als het oude app-code is
+
+
+============================================================
+17. TESTEN
+============================================================
+
+Draai altijd:
+
+   npm install
+   npm run lint
+   npm run build
+
+Voor mobiel:
+
+   npm run build-android
+   npm run build-ios
+
+Als iets faalt:
+1. Lees de foutmelding.
+2. Kijk welk bestand genoemd wordt.
+3. Fix imports of verwijder oude code.
+4. Draai opnieuw.
+
+
+============================================================
+18. COMMITTEN
+============================================================
+
+Voor je commit:
+
+   git status
+
+Controleer of er geen rare bestanden bij zitten:
+- .env
+- node_modules
+- .next
+- out
+- oude build-bestanden
+
+Daarna:
+
+   git add .
+   git commit -m "Set up new app from template"
+   git push
+
+
+============================================================
+19. KORTE CHECKLIST
+============================================================
+
+[ ] package.json naam aangepast
+[ ] package-lock.json bijgewerkt
+[ ] capacitor.config.ts appId aangepast
+[ ] capacitor.config.ts appName aangepast
+[ ] layout metadata aangepast
+[ ] manifest aangepast
+[ ] favicon vervangen
+[ ] app icons vervangen
+[ ] homepage aangepast
+[ ] oude routes verwijderd
+[ ] oude componenten verwijderd
+[ ] oude stores verwijderd
+[ ] ongebruikte providers verwijderd
+[ ] ongebruikte dependencies verwijderd
+[ ] .env.example bijgewerkt
+[ ] .env lokaal aangemaakt
+[ ] geen secrets in GitHub
+[ ] oude app-namen niet meer gevonden
+[ ] npm run lint werkt
+[ ] npm run build werkt
+[ ] Android/iOS build getest indien nodig
+
+
+============================================================
+20. BELANGRIJKSTE BESTANDEN OM TE WIJZIGEN
+============================================================
+
+Bij bijna elke nieuwe app pas je deze bestanden aan:
+
+1. package.json
+2. capacitor.config.ts
+3. src/app/layout.tsx
+4. src/app/manifest.json
+5. src/app/page.tsx
+6. src/app/globals.css
+7. src/styles/others/_variables.scss
+8. public/favicon/
+9. public/assets/
+10. .env.example
+11. README.md
+12. TEMPLATE_SETUP.md
+
+
+============================================================
+21. WINDOWS COMMANDO'S
+============================================================
+
+PowerShell naar projectmap:
+
+   cd C:\xampp\htdocs\app_template
+
+PowerShell script toestaan:
+
+   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+PowerShell script uitvoeren:
+
+   .\apply_app_template_cleanup_fixed_v2.ps1
+
+Git Bash script uitvoeren:
+
+   bash ./apply_app_template_cleanup.sh
+
+Node checken:
+
+   node -v
+   npm -v
+
+Installeren en bouwen:
+
+   npm install
+   npm run lint
+   npm run build
+
+
+============================================================
+22. ALS NODE NIET WERKT
+============================================================
+
+Als je krijgt:
+- node: command not found
+- node is not recognized
+
+Installeer Node.js LTS:
+
+   winget install OpenJS.NodeJS.LTS
+
+Daarna:
+1. Sluit VS Code helemaal af.
+2. Open VS Code opnieuw.
+3. Check:
+
+   node -v
+   npm -v
+
+
+============================================================
+23. ALS POWERSHELL SCRIPT NIET WERKT
+============================================================
+
+Als execution policy blokkeert:
+
+   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+Als je in CMD zit, voer PowerShell script zo uit:
+
+   powershell -ExecutionPolicy Bypass -File .\apply_app_template_cleanup_fixed_v2.ps1
+
+Als je een Bash-script gebruikt, open Git Bash en voer uit:
+
+   bash ./apply_app_template_cleanup.sh
+
+
+============================================================
+EINDCONTROLE
+============================================================
+
+Een goede template-app heeft:
+
+- geen oude appnaam
+- geen oude app-afbeeldingen
+- geen oude game/premium/punishment/player logica
+- generieke homepage
+- generieke metadata
+- correcte Capacitor appId
+- duidelijke README
+- duidelijke .env.example
+- werkende lint
+- werkende build

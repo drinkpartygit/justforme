@@ -1,0 +1,3268 @@
+[
+  {
+    "text": "Neem 1 slok van je drankje",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem een vlinke slok van je drankje",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "1 slokje voor jou",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 2 slokjes van je drankje",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem samen met je linker buurman 2 slokjes",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Bofkont je mag 1 slok uitdelen",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 1 slok, tenzij het zaterdag is",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 1 slok, tenzij het donderdag is",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 1 slok samen met $",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 1 slok, als dat niet te veel voor je is",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "classic"
+  },
+
+  {
+    "text": "Proost met iemand en neem 2 slokken",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 2 slokken met $",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "3 slokjes, of een handstand",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 3 slokken van je drankje",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 2 slokken van je drankje",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 2 slokken van iemands anders zijn drankje",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 2 en een halve slok",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 3 minislokjes",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 4 minislokjes",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Bofkont, je mag 3 slokken uidelen",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Degene die jou als laatste de telefoon gaf mag 2 slokken nemen",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+
+  {
+    "text": "Neem 3 slokken van je drankje",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 3 slokken als je glas meer dan de helft vol is",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 4 slokken met degene tegenover je",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 4 slokken als je rechtshandig bent",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 3 slokken als je linkshandig bent",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Geef iemand 3 slikken die het niet erg zou vinden",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Bofkont, je mag 4 slokken uitdelen",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 3 slokken met $",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Iedereen heeft geluk, behalve $. Jij mag 3 slokken nemen",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Proost met iemand en neem 4 slokken",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "classic"
+  },
+
+  {
+    "text": "5 slokjes voor jou",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "4 slokjes voor jou, deze valt nog mee",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Hoppaaa, drink de helft van wat nog in je glas zit leeg",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 4 slokjes, tenzij je $ heet",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 5 slokjes, tenzij $ naast je zit",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 5 slokken, tenzij het maandag is",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Drink de helft van je glas leeg",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Oeh lekker, doe maar een shotje",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Drink je glas leeg, als er minder dan de helft in zit",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 4 slokken, samen met $",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "classic"
+  },
+
+  {
+    "text": "Neem 6 slokken",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 5 slokken, als $ naast je zit",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "6 minislokjes voor jou",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "OHHHHHH, drink je hele glas maar leeg",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 6 slokken, of een shotje",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem een shotje met de gene rechts van je",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem een shotje met de gene links van je",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Neem 2 shotjes",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Speel steen, papier schaar met de gene rechts van je, de verliezer doet een shotje",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Drink je glas in 1 keer leeg",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "classic"
+  },
+
+  {
+    "text": "Heel simpel, neem 1 slok van je drankje.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Deze is ingewikkeld, neem 2 slokken van je drankje",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Neem 1 slok water (PS) pas op dat je niet te veel water drinkt, is slecht voor je",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Neem 1 slok met je ogen dicht.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Neem 1 slok als je zin hebt",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Neem 1 slok en proost met iemand naast je.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Neem 1 slok met je non-dominante hand.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Neem 1 klein slokje uit het glas van de persoon rechts van je (alleen met toestemming).",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Zet een shotje klaar voor de gene die de volgende ronde verliest",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Neem 1 slok nadat je het glas zachtjes tegen de tafel tikt.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Neem 1 slok met twee vingers aan het glas vast.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Wat leuk, geef 1 slok weg",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Haat jij jezelf ook, mooizo. Neem 1 slok",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Jij mag kiezen, 1 slok of uit het raam springen.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Iedereen mag proosten en een slok nemen. Behalve jij :(",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "$ 1 slok nemen omdat het lekker weer is",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+
+  {
+    "text": "Niemand houd van jou, drink 2 slokken tegen de pijn",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Neem 3 flinke slokken van je drankje. AUB",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Degene die het minst heeft gedronken tot nu toe mag 2 slokken nemen, jij bepaalt",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Degene die het meest heeft gedronken tot nu toe mag 2 slokken nemen, jij bepaalt",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Neem 4 slokken achter elkaar zonder te stoppen. Moet te doen zijn",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "De gene met het grootste ego mag als een brave daggoe 3 slokjes nemen, jij kiest",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Wees een brave daggoe en neem 4 slokken",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Als $ naast je zit neem met hem 3 slokken, anders mag je het alleen doen",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Bofkont, neem 2 slokken",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Neem 2 slokken als je $ heet",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Geen straf als $ naast je zit",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Neem 4 minislokjes",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Neem 3 slokken als $ of $ naast je zit",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Neem 2 slokken of neem 2 slokken",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Neem 3 slokken of neem 3 slokken",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Je hebt gewonnen, neem 3 slokken",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+
+  {
+    "text": "Kies 2 mensen uit die samen 3 slokken mogen nemen",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "De gene links van je mag 3 slokken nemen",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "De gene rechts van je mag 3 slokken nemen",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Kan erger, 4 slokken",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Aardigheidstest, neem zelf 3 slokken of de rest moet 3 slokken nemen",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Pies in je broek of neem 3 slokken",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Neem 4 slokken of neem 4 slokken",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Als je vind dat annanas op pizza hoort neem 3 slokken",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Jij nemen 3 slokken nu wollah",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Neem 3 slokken als een brave daggou",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "De gene rechts van je mag jou 3 slokken geven",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "4 kleine slokjes voor jou en iemand naar keuze",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Doe is gezellig, de gene die het vaakst op zijn telefoon zit tijdens dit spel 3 slokken",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Vind je jezelf hot, neem een shot",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Neem 3 slokken en zeg daarna woof als een brave daggoe. Anders shotje",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Wees een kerel en neem 3 slokken, dus vrouwen jullie hebben geluk",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+
+  {
+    "text": "De gene met het laagste IQ moet een shotje nemen. Als hij het niet mee eens is mag die 2 shotjes nemen",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Neem met je ogen dicht een shotje, de rest mag kiezen wat het wordt",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Plassen is verboden, de gene die als laatst naar de wc is geweest mag 1 shotje doen",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Doe een 1 op 3 met de gene rechts van je, zeggen jullie hetzelfde moet de gene links van je een shotje doen",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Alle vrouwen nemen 4 slokken, lijk je op een vrouw dan ook.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink 6 slokken achter elkaar zonder het glas neer te zetten.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink een half glas in maximaal 20 seconden.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink 3 grote slokken uit het glas van degene links van je (alleen met toestemming).",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink 5 slokken, tenzij je een kleine bitch bent",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink 4 slokken terwijl je op één been staat. Of neem een shotje",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink 4 slokken, het kon erger.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Neem een shotje, de gene die je het hardst genaaid heeft vandaag moet met je meedoen",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink een half glas met je non-dominante hand.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink de helft van je glas leeg",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Jij bent zeker jarig, want je mag een shotje weggeven.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Jij bent zeker jarig, want je mag shotje doen.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+
+  {
+    "text": "Bofkont, jij mag een rietatje trekken. Of je glas leeg drinken",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink een glas leeg van een speler naar keuze",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink je hele glas leeg, tenzij je $ heet",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink een heel glas leeg terwijl je moet springen op één plek. Tenzij je lekker zit, dan mag je ook 2 shotjes nemen",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink een glas leeg in minder dan 10 seconden.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Ik denk dat je jarig bent, want je mag 1 iemand uitkiezen die zijn glas moet leegdrinken",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink je glas leeg met je non-dominante hand.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Laat de groep een mixdrankje voor je maken; drink dat glas helemaal leeg.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink iemand anders zijn glas helemaal leeg.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Je hebt geluk, misschien... Doe steen papier schaar met de gene rechts van je. Als je wint drink een glas water leeg als je verliest neem 2 shotjes",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink je glas leeg terwijl de groep aftelt van 15.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink een vol glas leeg na een groepsproost met iedereen.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink je glas leeg zonder het tussendoor neer te zetten.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "De doktor belt, je hebt morgen een nieuwe lever nodig. Neem 2 shotjes",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Het kon erger, drink je glas bijna leeg, laat een pinkie hoeveelheid over",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Dit is de ergste denk ik, neem 3 shotjes",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Hoe lief zijn jou vrienden, de gene rechts van jou bepaald of je glas leeg moet",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+
+  {
+    "text": "De kleinste persoon neemt 1 slok",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "De grootste persoon neemt 1 slok",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen die $ aardig vind neemt 1 slok",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen behalve $ neemt 1 slok",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "De grootste slet van de groep mag 1 slok nemen",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "De gene die het hardst praat mag 1 slok nemen",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "1 slok voor de gene met de langste haren",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "2 slokjes voor de gene rechts van je",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ mag 2 slokjes nemen met iemand naar keuze",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ en $, proost en neem 2 slokjes",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen met veters neemt 1 slok.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Degene met de kortste voornaam neemt 1 slok.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Wie vandaag koffie heeft gedronken neemt 1 slok.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen met een ring of armband neemt 1 slok.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "De persoon links van $ neemt 1 slok.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen die al heeft gegaapt neemt 1 slok.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Wie het laatst heeft gelachen neemt 1 slok.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen met een donkere top neemt 1 slok.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "De jongste speler neemt 1 slok.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen die een huisdier heeft neemt 1 slok.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Wie een emoji in z’n laatste appje had, neemt 1 slok.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen met witte schoenen neemt 1 slok.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Degene die het laatst jarig was neemt 1 slok.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Links én rechts van $ nemen elk 1 slok.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen die ooit te laat kwam op een date neemt 1 slok (eerlijk!).",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+
+  {
+    "text": "Neem 2 slokken als je niet $ heet",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "De laatste die naar de wc is geweest neemt 2 slokken",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Personen met bril nemen 2 slokken (zonnebril telt)",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Links van $ en rechts van $ nemen 2 slokken",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen met een horloge neemt 2 slokken",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "De jongste speler neemt 2 slokken",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen met bril (zonnebril telt) neemt 2 slokken.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Wie vandaag heeft gesport neemt 2 slokken.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "De persoon met de oudste telefoon neemt 2 slokken.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen met een iPhone-hoesje neemt 2 slokken.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ kiest een kleur; iedereen die het draagt neemt 2 slokken.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Wie vandaag te laat was voor iets neemt 2 slokken.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "De langste speler neemt 2 slokken.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen met een horloge neemt 2 slokken.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Wie het meest recent heeft gedoucht neemt 2 slokken (wij vertrouwen je).",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen die sokken met print draagt neemt 2 slokken.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ wijst iemand aan met dezelfde beginletter: beide 2 slokken.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Degene met de meeste sleutels in z’n zak tas neemt 2 slokken.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen met een foto als lockscreen van zichzelf neemt 2 slokken.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Wie het verst van de deur zit neemt 2 slokken.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+
+  {
+    "text": "Iedereen die vandaag heeft gestrest neemt 3 slokken (eerlijk zijn)",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Degene met de meeste notificaties op z’n telefoon neemt 3 slokken",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Wie het hardst kan fluiten mag 3 slokken uitdelen; anders zelf nemen",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ kiest iemand die 3 slokken neemt",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen met een hoodie of trui neemt 3 slokken",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Degene met de meeste apps open neemt 3 slokken",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen die ooit is blijven zitten (school) neemt 3 slokken.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Wie het meest recent ‘sorry’ heeft gezegd neemt 3 slokken.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ kiest een categorie (bijv. ‘fruit’); wie niets kan noemen neemt 3 slokken.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen die vandaag iets online kocht neemt 3 slokken.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "De perso(o)n(en) met de meeste ongelezen berichten nemen 3 slokken.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ kiest iemand: die wijst nog iemand aan; beiden 3 slokken.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen die slippers of sandalen draagt neemt 3 slokken.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Wie het snelst met z’n ogen knippert deelt 3 slokken uit; anders zelf nemen.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Personen met een foto van hun huisdier in de laatste 20 foto’s nemen 3 slokken.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen die ooit z’n naam heeft veranderd op socials neemt 3 slokken.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ en degene recht tegenover elkaar nemen elk 3 slokken.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Wie het snelst ‘tongbreker’ zegt zonder fouten deelt 3 slokken uit; anders zelf 3.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen die ooit geghost is, neemt 3 slokken (sterkte).",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Degene met de meeste openstaande tabbladen neemt 3 slokken.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Links van $ neemt 2 slokken en mag 1 uitdelen.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+
+  {
+    "text": "Iedereen met veters neemt 4 slokken",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "De speler die het dichtst bij de deur zit neemt 4 slokken",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen die vandaag te laat was voor iets neemt 4 slokken",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ geeft 4 slokken aan twee verschillende mensen (verdeeld)",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Degene met de meeste unread messages neemt 4 slokken",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen met een donkere top neemt 4 slokken",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen die vandaag iets heeft laten vallen neemt 4 slokken.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ wijst twee mensen aan: verdeel samen 4 slokken.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Wie de meeste talen spreekt neemt 4 slokken (show off).",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen met notificaties aan voor nieuwsapps neemt 4 slokken.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "De laatste die zijn/haar telefoon oppakt, deelt 4 slokken uit; anders zelf nemen.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ kiest een emoji; wie ‘m het meest gebruikt in z’n top 5 neemt 4 slokken.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen met een piercing neemt 4 slokken.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Wie het snelst alfabet achteruit kan zeggen deelt 4 slokken uit; anders zelf 4.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "De speler met de meeste kilometers op z’n laatste rit (OV/auto) neemt 4 slokken.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen wiens telefoon op < 20% staat neemt 4 slokken (powerbank?).",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ en de persoon met dezelfde schoenenkleur nemen elk 4 slokken.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Wie het vaakst op snooze drukt (volgens eer en geweten) neemt 4 slokken.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen die een bijnaam heeft in de groep neemt 4 slokken.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Degene die het dichtst bij de deur zit neemt 4 slokken.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ kiest iemand; die kiest nog iemand: samen 4 slokken (verdeel maar).",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+
+  {
+    "text": "Degene die het laatst jarig is geweest neemt 1 shot of 6 slokken",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ wijst één persoon aan: die doet 1 shot (of drinkt glas tot de helft)",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen met een Apple-device neemt 5 slokken; anders 1 shot",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "De langste en de kortste proosten; beiden nemen 5 slokken",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Wie het hardst kan ‘proost’ roepen deelt 6 slokken uit; anders zelf nemen",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Degene met de meeste volgers op socials neemt 1 shot",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Degene met de meeste volgers op socials neemt 1 shot of 6 slokken.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ wijst één persoon aan: die neemt 1 shot (of 6 slokken).",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen met Apple-device neemt 6 slokken; Android 3 slokken (sorry/not sorry).",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "De langste én de kortste proosten: beiden 6 slokken.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Wie het hardst ‘PROOST!’ kan roepen deelt 6 slokken uit; anders zelf 6.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ kiest een hand: iedereen die ‘rechts’ koos en fout zat neemt 6 slokken.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen met meer dan 30.000 foto’s in de galerij neemt 6 slokken (camera roll chaos).",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Wie het meest recente voicebericht heeft gestuurd neemt 6 slokken.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ kiest ‘even’ of ‘oneven’; iedereen met geboortedag die matcht neemt 6 slokken.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "De eerste die niest binnen 10 seconden ontsnapt; de rest neemt 6 slokken.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen die ooit een ex heeft ge-‘unfollowen’ neemt 6 slokken.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ en degene met dezelfde initiaal van achternaam nemen elk 6 slokken.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Wie de meeste landen bezocht heeft neemt 1 shot (of 6 slokken).",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Iedereen die ooit een tatoeage wil (of heeft) neemt 6 slokken.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Degene die het laatst ‘ik hou van je’ zei, neemt 1 shot (liefde doet dorst).",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+
+  {
+    "text": "Welke smurf past het beste bij jou, bijvoorbeeld brilsmurf?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wat is het duurste wat je ooit gekocht hebt?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wat zou je als eerste doen wanneer je de loterij wint?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Welk jaar in je leven vond je het leukst, bvb (2018)",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wat is jou slechste eigenschap?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Hoeveel uur per dag zit je op je mobiel?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wat wil je later worden?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Waar zou je later willen wonen?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wat is je favourite serie?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wat is je favourite film?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+
+  {
+    "text": "Sla je wel een seen dag over met douchen?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Zou je het zeggen als iemand naar zweet ruikt?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wanneer heb je voor eht laatst gelogen?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wanneer heb je voor het laatst gehuild?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wat is je grootste angst?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Heb je een verborgen talent?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Heb je ooit de wet overtreden?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "$ en $ hebben ruzie, wie denk je dat het gestart heeft?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Hoeveel geld heb je verdiend deze maand?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Hoeveel relaties heb je gehad?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+
+  {
+    "text": "Wat is een onpopulaire mening die jij stiekem hebt?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Zou je iemand die je niet leuk vindt zoenen voor €1000,00?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wie vind je knapper $ of $",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Waarom is je laatste relatie stukgelopen?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Heb je wel is wat gestolen en wat?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Zou je $ slaan voor een gratis drankje?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Ben je wel eens vreemdgegaan?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wie is er slimmer $ of $",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Van wie zou je winnen in een gevecht?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "$ of $. Wie zou je het minst missen als ze nu weg zouden gaan?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+
+  {
+    "text": "Waar raak jij het liefst aangeraakt?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wat vind jij de meest opwindende eigenschap in iemand?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wat is de heetste droom die jij ooit hebt gehad?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wie in deze kamer zou jij het liefst zoenen?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wat is jouw favoriete voorspel?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wat is het meest romantische dat jij ooit hebt gedaan?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wat is jouw ultieme guilty pleasure in bed?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wat zou jij doen als iemand die je leuk vindt jou nu zou zoenen?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wat is de meest intieme foto op jouw telefoon?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Welke kleding vind jij het meest aantrekkelijk bij iemand?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+
+  {
+    "text": "Wat is jouw ultieme seksuele fantasie?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wat is de spannendste plek waar jij ooit seks hebt gehad?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wie in deze kamer zou jij kiezen voor een one-night stand?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wat is iets dat jij nog wilt uitproberen in bed?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wat is de heetste herinnering die jij hebt?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Ben jij eerder dominant of onderdanig?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Hoeveel bedpartners heb jij gehad?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wat is jouw favoriete standje?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Wat is jouw grootste turn-on?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Waar droom jij over tijdens een geile droom?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+
+  {
+    "text": "Denk jij dat liefde op het eerste gezicht echt bestaat?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Vind jij dat flirten oké is als je een relatie hebt?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Vind jij dat jaloezie gezond kan zijn?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Zou jij daten met iemand die je baas is?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Denk jij dat mannen en vrouwen echt vrienden kunnen zijn?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Vind jij dat social media relaties verpest?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Moet je altijd eerlijk zijn over wat je voelt?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Zou jij iemand daten die nog contact heeft met een ex?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Denk jij dat liefde belangrijker is dan seks?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Zou jij een relatie kunnen hebben met iemand die ver weg woont?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+
+  {
+    "text": "Zou jij vreemdgaan als niemand het ooit zou weten?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Vind jij dat porno een relatie beïnvloedt?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Zou jij iemand daten die al kinderen heeft?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Vind jij dat seks op de eerste date oké is?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Zou jij ooit openstaan voor een open relatie?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Vind jij dat liefde zonder seks kan bestaan?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Denk jij dat mannen emotioneler zijn dan ze laten zien?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Zou jij ooit iemand daten voor geld?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Denk jij dat romantiek nog bestaat?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Vind jij dat looks belangrijker zijn dan karakter?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+
+  {
+    "text": "Denk jij dat mensen gemaakt zijn voor monogamie?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Vind jij dat seks beter wordt met liefde?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Zou jij iemand vergeven die is vreemdgegaan?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Denk jij dat flirten via appjes overschat wordt?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Vind jij dat vrouwen net zo open mogen zijn over seks als mannen?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Zou jij ooit een trio willen proberen?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Vind jij dat seks zonder liefde leeg is?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Zou jij liever geweldig zijn in bed of de perfecte partner?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Vind jij dat open relaties werken?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Denk jij dat fantaseren over iemand anders vreemdgaan is?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+
+  {
+    "text": "Zou jij deelnemen aan een swingersavond?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Vind jij dat fetisjen normaal zijn?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Zou jij ooit een sext sturen naar iemand in deze groep?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Denk jij dat mensen te preuts zijn over seks?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Vind jij dat dirty talk bij seks hoort?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Zou jij iemand daten met een uitgesproken kink?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Denk jij dat porno een realistisch beeld van seks geeft?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Zou jij ooit iemand verleiden die eigenlijk verboden terrein is?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Denk jij dat jij goed bent in bed?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Vind jij dat seksuele fantasieën gedeeld moeten worden met je partner?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+
+  {
+    "text": "Zou jij ooit iets seksueels opnemen met je partner?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Vind jij dat iedereen zijn seksuele voorkeuren moet kunnen delen?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Denk jij dat jij iemand echt kunt verleiden zonder woorden?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Vind jij dat flirten altijd een vorm van verlangen is?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Denk jij dat liefde en seks los van elkaar kunnen bestaan?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Zou jij een relatie beëindigen als de seks slecht is?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Denk jij dat jij meer open bent over seks dan anderen?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Zou jij een one-night stand hebben met iemand uit de groep?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Vind jij dat jij goed bent in verleiden?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Zou jij ooit vreemdgaan puur uit lust?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+
+  {
+    "text": "Wat maakt jou gelukkig op een gewone dag?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wie kan jou altijd laten lachen?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat waardeer jij het meest in een partner?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat is jouw favoriete jeugdherinnering?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Waar ben jij het meest trots op?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wie vertrouw jij het meest in je leven?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat is jouw favoriete eigenschap aan jezelf?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wanneer heb jij voor het laatst iemand geholpen?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wanneer voelde jij je voor het laatst blij?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat is een klein gebaar dat jou altijd raakt?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+
+  {
+    "text": "Wanneer voelde jij je voor het laatst echt sexy?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat vind jij aantrekkelijk aan jezelf?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat is de liefste aanraking die jij ooit kreeg?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wanneer voelde jij je het meest op je gemak bij iemand?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat vind jij belangrijker: emotionele of fysieke connectie?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wanneer voelde jij vlinders in je buik voor het laatst?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat is jouw ideale type qua innerlijk?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat vind jij het mooiste aan verliefd zijn?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wie in deze kamer vertrouw jij het meest?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat is jouw perfecte ochtend met iemand die je leuk vindt?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+
+  {
+    "text": "Wanneer heb jij iemand voor het laatst gekust?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat is jouw meest romantische herinnering?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wanneer voelde jij je het meest begeerd?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Met wie voel jij de sterkste chemie?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat vind jij het spannendste aan intimiteit?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat is jouw favoriete plek om aangeraakt te worden?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wanneer voelde jij je het meest verbonden met iemand?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat is de liefste kus die jij ooit kreeg?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat maakt iemand voor jou onweerstaanbaar?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat is jouw ultieme manier van flirten?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+
+  {
+    "text": "Wat is het spannendste wat jij ooit in bed hebt meegemaakt?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat is jouw grootste seksuele fantasie?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wie in deze kamer zou jij het liefst in bed hebben?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat vind jij het meest opwindend tijdens seks?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat is het heetste compliment dat jij ooit kreeg?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat is jouw ultieme afknapper in bed?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wie heeft jou ooit het meest verrast in de slaapkamer?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat is jouw favoriete moment na seks?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wanneer was jouw eerste keer en hoe was die?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat vind jij belangrijker: passie of vertrouwen?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+
+  {
+    "text": "Wat is het meest extreme dat jij ooit seksueel hebt gedaan?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wie zou jij kiezen voor een geheime nacht samen?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat is het vuilste dat ooit tegen jou is gezegd (en je leuk vond)?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat is de langste sekssessie die jij ooit had?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat is jouw grootste turn-on bij iemand?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat zou jij nog willen proberen maar durf je niet?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wanneer had jij je eerste orgasme?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat is jouw favoriete standje?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat is jouw grootste seksuele geheim?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Wat is jouw ultieme ‘ik kan niet geloven dat ik dit deed’-moment?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+
+  {
+    "text": "Doe een high-five met iedereen in de groep.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Trek de gekste gezichtsuitdrukking die je kunt bedenken.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Dans 5 seconden zonder muziek.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Zeg drie complimenten tegen drie verschillende mensen.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Vertel een flauwe mop met een serieus gezicht.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Imiteer een dier en laat de groep raden welk dier het is.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Doe een flip, als je het kan",
+    "severity": 1,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Doe 10 squats terwijl je een liedje zingt.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Zeg het alfabet achteruit, of doe drie push-ups als het niet lukt.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Doe alsof je een robot bent totdat de volgende aan de beurt is.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+
+  {
+    "text": "Doe alsof je iemand uit de groep een liefdesverklaring doet.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Laat een ander je kapsel voor 30 seconden ‘stylen’.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Doe 15 seconden een victory-dansje.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Laat iemand een willekeurig woord kiezen en maak daar een rap van.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Zing een kinderliedje zo serieus mogelijk.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Doe 10 seconden alsof je een nieuwslezer bent.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Laat iemand iets op je gooien, en jij moet raden wat het is.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Trek een grappig gezicht en hou het 10 seconden vol.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Doe iemand na in de groep, de rest moet raden wie het is.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+
+  {
+    "text": "Doe een korte speech alsof je een prijs wint.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Imiteer iemand uit de groep zo goed mogelijk.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Doe een dansmove die niemand verwacht.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Laat iemand je handen gebruiken om iets te eten of drinken.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Vertel een gênant verhaal over jezelf.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Doe een ‘cheesy’ openingszin tegen iemand in de groep.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Zing een liedje terwijl je de persoon naast je aankijkt.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Laat iemand een willekeurige TikTok-dans uitkiezen die jij moet doen.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+
+  {
+    "text": "Kus de lucht alsof je in een film zit.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Dans 10 seconden sensueel met een denkbeeldige partner.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Fluister iets flirterigs in het oor van de persoon links van je.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Doe alsof je een liefdesverklaring doet aan iemand in de groep.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Doe een 5-seconden slow-motion dans.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Zing een liefdesliedje alsof je het meent.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Imiteer een romantische filmkus zonder iemand te raken.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Dans met iemand alsof het jullie eerste date is.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Doe een flirtpose en zeg ‘kom hier vaker?’.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Flirt met de camera alsof je in een muziekvideo zit.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+
+  {
+    "text": "Doe een verleidelijke blik naar iemand uit de groep.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Geef een compliment op een sexy manier.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Kijk iemand 10 seconden diep in de ogen zonder te lachen.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Fluister je favoriete woord op een verleidelijke toon.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Dans op een sensueel nummer dat iemand anders kiest.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Kus iemand op de wang of geef een luchtkus als alternatief.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Doe 10 seconden alsof je een striptease begint (houd het speels).",
+    "severity": 5,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Zing een zwoel liedje terwijl je iemand aankijkt.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Dans dicht bij iemand zonder hem of haar aan te raken.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Doe alsof je iemand probeert te verleiden in 10 seconden.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+
+  {
+    "text": "Doe een dier na dat de groep kiest.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Praat 1 minuut in rijm.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Zing een liedje in operastijl.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Doe alsof je een dronken persoon bent.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Vertel een mop zo slecht dat het grappig wordt.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Lees een random zin van je telefoon voor alsof het poëzie is.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Trek je grappigste pose en blijf 5 seconden zo staan.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Doe een TikTok-dans die iemand anders kiest.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Zeg iets romantisch met een boze stem.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Doe een gevecht in slow motion.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "funny"
+  },
+
+  {
+    "text": "Zing je favoriete nummer met een bek vol water.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Laat iemand een random woord kiezen en gebruik dat 5 keer in één zin.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Doe alsof je een beroemdheid bent op de rode loper.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Laat de groep jouw lach imiteren.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Doe een 10-seconden interpretatieve dans over pizza.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Praat 2 minuten met een Brits accent.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Lees een tekstbericht van je telefoon in dramatische toon.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Imiteer de persoon rechts van je.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Laat iemand je hand gebruiken om een drankje te nemen.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Zeg 5 keer ‘ik ben geweldig’ met verschillende emoties.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "funny"
+  },
+
+  {
+    "text": "Doe alsof je een kat bent die boos is.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Doe een freestyle rap over de persoon links van je.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Doe een robotdans in slow motion.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Zeg een willekeurige zin met het woord 'worst' erin.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Doe een beroemdheid na terwijl je nipt van je drankje.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Vertel een verhaal dat eindigt met een slechte grap.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Doe 15 seconden een polonaise-solo.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Praat 30 seconden in een geheimtaal.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Doe een dramatische 'ik hou van je'-scène.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Doe 10 seconden de kippendans alsof het een serieus optreden is.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "funny"
+  },
+
+  {
+    "text": "Flirt met iemand op een overdreven dramatische manier.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Doe alsof je een sexy reclamespot opneemt voor tandpasta.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Laat iemand iets op je gooien, jij moet raden wat het is.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Zeg iets stouts op een overdreven romantische toon.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Vertel een gênant verhaal alsof het een heldendaad was.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Doe 15 seconden alsof je een stripfiguur bent.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Kijk iemand 5 seconden verleidelijk aan en zeg 'hey jij daar'.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Dans met een voorwerp alsof het je date is.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Doe alsof je net een Oscar hebt gewonnen en bedank je ex.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Maak een overdreven compliment aan iemand in de kamer.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "funny"
+  },
+
+  {
+    "text": "Doe 10 seconden een sexy dans (hou het grappig).",
+    "severity": 5,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Imiteer iemand die denkt dat ze geweldig kunnen flirten.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Doe een korte liefdesscène met een denkbeeldige partner.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Fluister een 'geheim' in de lucht op een sensuele toon.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Zeg je favoriete scheldwoord op een sexy manier.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Doe alsof je iemand probeert te verleiden met een grap.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Dans op een nummer dat je normaal nooit zou durven.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Doe een 'slow motion' zoenscène met de lucht.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Doe een dramatische break-up speech tegen een plant.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Zeg iets wat klinkt als een compliment maar het niet is.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "funny"
+  },
+
+  {
+    "text": "Probeer met je tong je neus aan te raken.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Laat iemand je handen besturen voor 20 seconden.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Drink een slokje zonder je handen te gebruiken.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Loop 10 seconden achteruit alsof het normaal is.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Maak dierengeluiden tot iemand raadt welk dier het is.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Eet een klein hapje alsof het het lekkerste ooit is.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Trek een rare lach en hou het 10 seconden vol.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Kijk 10 seconden naar iemand zonder te knipperen.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Praat 15 seconden als een alien.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Trek je sokken aan je handen en doe alsof het poppen zijn.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "weird"
+  },
+
+  {
+    "text": "Trek een kledingstuk binnenstebuiten en draag het 3 minuten.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Laat iemand anders bepalen hoe je 1 minuut beweegt.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Eet iets met stokjes (of gebruik vorken als drumsticks).",
+    "severity": 2,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Zing het volkslied van een verzonnen land.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Gebruik een voorwerp alsof het een microfoon is.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Praat 30 seconden tegen een voorwerp alsof het leeft.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Doe alsof je een vampier bent die iemand verleidt.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Laat iemand een gek kapsel bij je maken.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Doe een dier na dat alleen 'sexy' geluiden maakt.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Praat 15 seconden als een filmvillain.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "weird"
+  },
+
+  {
+    "text": "Laat iemand jouw beste 'flirtmove' beoordelen.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Doe een dans alsof je in slow motion in een regenstorm staat.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Zeg een random woord zó vaak dat het zijn betekenis verliest.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Doe 10 seconden een verleidelijke catwalkloop.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Praat 15 seconden met een zwoele stem.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Doe een filmkus zonder iemand te raken.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Doe 10 seconden luchtgitaar op een sexy manier.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Laat iemand bepalen welk lichaamsdeel je moet bewegen.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Doe 5 seconden een 'modelpose'.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Zeg iets random met het woord 'liefde' erin.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "weird"
+  },
+
+  {
+    "text": "Doe een sexy dansmove (grappig houden).",
+    "severity": 4,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Laat iemand iets op je voorhoofd tekenen met een vinger.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Doe alsof je een parfumreclame opneemt.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Laat iemand iets op je gooien, jij moet raden wat het is",
+    "severity": 4,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Zing een liefdesliedje voor iemand in de kamer.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Doe alsof je een dier bent dat probeert te flirten.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Doe 10 seconden een dans zonder je handen te gebruiken.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Laat iemand een zin kiezen die jij sensueel moet zeggen.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Doe alsof je een supermodel bent dat uitglijdt.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Praat 10 seconden alsof je iemand probeert te verleiden.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "weird"
+  },
+
+  {
+    "text": "Geef $ een lapdance.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Doe alsof je iemand verleidt met alleen oogcontact.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Fluister een compliment dat iedereen hoort.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Doe een 5-seconden slow dance met iemand.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Laat iemand iets op je gooien, jij moet raden wat het is.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Zing een sexy zin uit een willekeurig liedje.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Doe 5 seconden alsof je in een steamy videoclip speelt.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Laat iemand jouw 'flirtblik' beoordelen.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Doe 10 seconden alsof je je klaarmaakt voor een date.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Doe een 'ik hou van je' scène op de meest overdreven manier.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "weird"
+  }
+]

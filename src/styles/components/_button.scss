@@ -1,0 +1,138 @@
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 20px;
+  margin-bottom: 6px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  cursor: pointer;
+  text-align: center;
+  transition: 0.1s ease;
+  min-width: 100px;
+
+  &.button--align-left {
+    justify-content: flex-start;
+  }
+
+  &.button--align-center {
+    justify-content: center;
+  }
+
+  &.button--align-right {
+    justify-content: flex-end;
+  }
+
+  &.button--align-space-between {
+    justify-content: space-between;
+  }
+
+  &.button--spread {
+    width: 100%;
+  }
+
+  &.button--small {
+    padding: 10px 15px;
+    font-size: 0.875rem;
+  }
+
+  &.button--medium {
+    padding: 15px 20px;
+    font-size: 1rem;
+  }
+
+  &.button--large {
+    padding: 20px 25px;
+    font-size: 1.125rem;
+  }
+
+  &.button--icon-only {
+    aspect-ratio: 1;
+    min-width: 0;
+  }
+
+  &.button--primary {
+    --color: var(--primary);
+    --shadow: var(--primary-shadow);
+  }
+
+  &.button--secondary {
+    --color: var(--secondary);
+    --shadow: var(--secondary-shadow);
+  }
+
+  &.button--tertiary {
+    --tertiary-border-color: var(--text-secondary);
+    --tertiary-text-color: var(--text-main);
+    --color: transparent;
+    color: var(--tertiary-text-color);
+    border: 3px solid var(--tertiary-border-color);
+    --shadow: var(--tertiary-border-color);
+  }
+
+  &.button--clean {
+    --color: transparent;
+    --shadow: transparent;
+    color: var(--text-main);
+    border: none;
+    padding: 10px;
+    margin: 0;
+
+    &:active,
+    &.button--pressed {
+      --color: rgba(255, 255, 255, 0.1);
+    }
+  }
+
+  &.button--success {
+    --color: var(--success);
+    --shadow: var(--success-shadow);
+  }
+
+  &.button--danger {
+    --color: var(--danger);
+    --shadow: var(--danger-shadow);
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    pointer-events: none;
+    transform: translateY(3px);
+    box-shadow: 0 3px 0 0 var(--shadow);
+  }
+
+  background-color: var(--color);
+  color: #ffffff;
+  box-shadow: 0 6px 0 0 var(--shadow);
+
+  &:active:not(&.button--clean),
+  &.button--pressed {
+    transform: translateY(4px);
+    box-shadow: 0 2px 0 0 var(--shadow);
+  }
+}
+
+.menu-button {
+  padding: 10px;
+  border-radius: 15px;
+  overflow: hidden;
+
+  &.menu-button--active {
+    background-color: var(--color-gray-700);
+    border-radius: 12px;
+
+    img {
+      scale: 1.2;
+    }
+  }
+
+  img {
+    transition: 0.2s ease;
+    width: 36px;
+    height: 36px;
+  }
+}

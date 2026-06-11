@@ -1,0 +1,49 @@
+{
+    "name": "justforme",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+        "dev": "next dev --turbopack",
+        "build": "next build",
+        "build-android": "next build && npx cap copy android && npx cap sync android",
+        "build-ios": "next build && npx cap copy ios && npx cap sync ios",
+        "start": "next start",
+        "lint": "eslint"
+    },
+    "dependencies": {
+        "@capacitor-community/safe-area": "^7.0.0-beta.4",
+        "@capacitor/android": "^7.4.4",
+        "@capacitor/cli": "^7.4.3",
+        "@capacitor/core": "^7.4.3",
+        "@capacitor/device": "^7.0.2",
+        "@capacitor/ios": "^7.4.4",
+        "@capacitor/screen-orientation": "^7.0.2",
+        "@fontsource-variable/nunito": "^5.2.6",
+        "@types/canvas-confetti": "^1.9.0",
+        "canvas-confetti": "^1.9.3",
+        "clsx": "^2.1.1",
+        "cordova-plugin-purchase": "^13.12.1",
+        "framer-motion": "^12.23.13",
+        "next": "^15.5.7",
+        "react": "19.1.0",
+        "react-dom": "19.1.0",
+        "react-icons": "^5.5.0",
+        "sass": "^1.92.1",
+        "zustand": "^5.0.8"
+    },
+    "devDependencies": {
+        "@eslint/eslintrc": "^3",
+        "@storybook/addon-styling-webpack": "^3.0.0",
+        "@storybook/nextjs": "^10.3.6",
+        "storybook": "^10.4.3",
+        "@tailwindcss/postcss": "^4",
+        "@types/node": "^20",
+        "@types/react": "^19",
+        "@types/react-dom": "^19",
+        "eslint": "^9",
+        "eslint-config-next": "15.5.2",
+        "sass-embedded": "^1.93.2",
+        "tailwindcss": "^4",
+        "typescript": "^5"
+    }
+}

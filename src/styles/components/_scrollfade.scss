@@ -1,0 +1,41 @@
+$fade-size: 20px;
+
+.scroll-fade {
+  --top-mask-size: 0px;
+  --bottom-mask-size: 0px;
+  --left-mask-size: 0px;
+  --right-mask-size: 0px;
+  mask-image:
+    linear-gradient(
+      to bottom,
+      black 0,
+      transparent var(--top-mask-size, 0px),
+      transparent calc(100% - var(--bottom-mask-size, 0px)),
+      black 100%
+    ),
+    linear-gradient(
+      to right,
+      black 0,
+      transparent var(--left-mask-size, 0px),
+      transparent calc(100% - var(--right-mask-size, 0px)),
+      black 100%
+    ),
+    linear-gradient(#000000 0 0); // This is required to invert the effect of stacking two masks
+  mask-composite: exclude;
+
+  &.scroll-fade-top {
+    --top-mask-size: #{$fade-size};
+  }
+
+  &.scroll-fade-bottom {
+    --bottom-mask-size: #{$fade-size};
+  }
+
+  &.scroll-fade-left {
+    --left-mask-size: #{$fade-size};
+  }
+
+  &.scroll-fade-right {
+    --right-mask-size: #{$fade-size};
+  }
+}

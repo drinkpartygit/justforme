@@ -1,0 +1,124 @@
+﻿@import "tailwindcss";
+
+@theme {
+  --color-primary: #2563eb;
+  --color-primary-shadow: #1d4ed8;
+
+  --color-background: #111827;
+  --color-background-secondary: #1f2937;
+  --color-text: #f9fafb;
+
+  /* Legacy aliases kept temporarily so older components keep compiling while you remove them. */
+  --color-red-custom: #ef4444;
+  --color-purple-light-custom: #a78bfa;
+  --color-purple-dark-custom: #6d28d9;
+  --color-yellow-light-custom: #fde68a;
+  --color-brown-custom: #92400e;
+}
+
+html.light {
+  --color-primary: #2563eb;
+  --color-primary-shadow: #1d4ed8;
+  --color-background: #f9fafb;
+  --color-background-secondary: #ffffff;
+  --color-text: var(--color-gray-900);
+}
+
+html.dark {
+  --color-primary: #60a5fa;
+  --color-primary-shadow: #2563eb;
+  --color-background: var(--color-gray-900);
+  --color-background-secondary: var(--color-gray-800);
+  --color-text: var(--color-gray-100);
+}
+
+@keyframes move-left-out {
+  from {
+    transform: translateX(0%);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes move-left-in {
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(0%);
+  }
+}
+
+@keyframes move-right-out {
+  from {
+    transform: translateX(0%);
+  }
+
+  to {
+    transform: translateX(50%);
+  }
+}
+
+@keyframes move-right-in {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(0%);
+  }
+}
+
+::view-transition-old(slide-left) {
+  animation: 0.4s ease both move-left-out;
+}
+
+::view-transition-new(slide-left) {
+  animation: 0.4s ease both move-left-in;
+  box-shadow: 5px 0 20px 10px rgba(0, 0, 0, 0.1);
+}
+
+::view-transition-old(slide-right) {
+  animation: 0.4s ease both move-right-out;
+}
+
+::view-transition-new(slide-right) {
+  animation: 0.4s ease both move-right-in;
+  box-shadow: 5px 0 20px 10px rgba(0, 0, 0, 0.1);
+}
+
+::view-transition-old(no-animation),
+::view-transition-new(no-animation) {
+  animation: none;
+}
+
+.arrow-back {
+  position: relative;
+  display: block;
+  width: 25px;
+  height: 25px;
+}
+
+.arrow-back::before,
+.arrow-back::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 20px;
+  height: 5px;
+  background-color: currentColor;
+  border-radius: 2px;
+}
+
+.arrow-back::before {
+  top: 5px;
+  transform: rotate(-40deg);
+}
+
+.arrow-back::after {
+  bottom: 5px;
+  transform: rotate(40deg);
+}

@@ -1,0 +1,128 @@
+.h-screen {
+  height: 100vh;
+}
+
+html,
+body {
+  overscroll-behavior: none;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+body {
+  font-family: "Nunito Variable", var(--font-noto-emoji), sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+img {
+  -webkit-user-drag: none;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+textarea:focus,
+input:focus {
+  outline: none;
+}
+
+.loading-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100dvh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: var(--z-index-loading-screen);
+  overflow: hidden;
+
+  &.blank-screen {
+    z-index: var(--z-index-blank-screen);
+  }
+
+  &.loading-screen--in {
+    animation: fadeIn 200ms forwards;
+  }
+
+  &.loading-screen--out {
+    animation: fadeOut 200ms forwards;
+  }
+}
+
+.loader {
+  border: 3.5px solid white;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border-top-color: transparent;
+  animation: rotate 1s linear infinite;
+}
+
+.safe-area-container {
+  min-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.safe-area-padding {
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.strikethrough {
+  position: relative;
+}
+
+.strikethrough::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  right: 0;
+  border-top: 2px solid;
+  border-color: inherit;
+  transform: rotate(-15deg);
+}
+
+.app-background {
+  position: relative;
+  overflow: clip;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: var(--color-background);
+    z-index: 0;
+  }
+
+  & > * {
+    position: relative;
+    z-index: 2;
+  }
+}
+
+.safe-area-bottom-fill::after {
+  content: "";
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: env(safe-area-inset-bottom);
+  background-color: var(--color-background);
+}
+
+.safe-area-top-fill::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: env(safe-area-inset-top);
+}

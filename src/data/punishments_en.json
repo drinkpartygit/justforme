@@ -1,0 +1,3268 @@
+[
+  {
+    "text": "Take 1 sip of your drink",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take a big sip of your drink",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "1 small sip for you",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 2 sips of your drink",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Together with your left neighbor, take 2 sips",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Lucky you, you may give 1 sip to someone",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 1 sip, unless it's Saturday",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 1 sip, unless it's Thursday",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 1 sip together with $",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 1 sip, if that's not too much for you",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "classic"
+  },
+
+  {
+    "text": "Cheers with someone and take 2 sips",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 2 sips with $",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "3 sips, or a handstand",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 3 sips of your drink",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 2 sips of your drink",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 2 sips from someone else's drink",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 2 and a half sips",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 3 mini sips",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 4 mini sips",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Lucky you, you may give out 3 sips",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "The person who last handed you the phone may take 2 sips",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "classic"
+  },
+
+  {
+    "text": "Take 3 sips of your drink",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 3 sips if your glass is more than half full",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 4 sips with the person opposite you",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 4 sips if you're right-handed",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 3 sips if you're left-handed",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Give 3 sips to someone who wouldn't mind",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Lucky you, you may give out 4 sips",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 3 sips with $",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Everyone is lucky except $. You may take 3 sips",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Cheers with someone and take 4 sips",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "classic"
+  },
+
+  {
+    "text": "5 sips for you",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "4 sips for you, this one's not too bad",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Hoppaaa, drink half of what's left in your glass",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 4 sips, unless your name is $",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 5 sips, unless $ is sitting next to you",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 5 sips, unless it's Monday",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Drink half of your glass",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Ooh nice, take a shot",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Finish your glass if it's less than half full",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 4 sips together with $",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "classic"
+  },
+
+  {
+    "text": "Take 6 sips",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 5 sips if $ is sitting next to you",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "6 mini sips for you",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "OHHHHHH, just drink your whole glass",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 6 sips, or a shot",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take a shot with the person to your right",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take a shot with the person to your left",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Take 2 shots",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Play rock, paper, scissors with the person to your right, the loser takes a shot",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "classic"
+  },
+  {
+    "text": "Chug your whole glass in one go",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "classic"
+  },
+
+  {
+    "text": "Very simple, take 1 sip of your drink.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "This one's complicated, take 2 sips of your drink",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Take 1 sip of water (PS) be careful not to drink too much water, that's bad for you",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Take 1 sip with your eyes closed.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Take 1 sip if you feel like it",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Take 1 sip and cheers with someone next to you.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Take 1 sip with your non-dominant hand.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Take 1 small sip from the glass of the person to your right (only with permission).",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Prepare a shot for whoever loses the next round",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Take 1 sip after you gently tap your glass on the table.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Take 1 sip while holding your glass with two fingers.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "How nice, give 1 sip away",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Do you hate yourself too? Nice. Take 1 sip",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "You may choose: 1 sip or jumping out the window.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Everyone may cheers and take a sip. Except you :(",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "$ takes 1 sip because the weather is nice",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+
+  {
+    "text": "Nobody loves you, drink 2 sips to ease the pain",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Take 3 big sips of your drink. Please",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "The person who has drunk the least so far may take 2 sips, you decide",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "The person who has drunk the most so far may take 2 sips, you decide",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Take 4 sips in a row without stopping. Should be doable",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "The one with the biggest ego may take 3 sips like a good doggo, you choose",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Be a good doggo and take 4 sips",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "If $ is sitting next to you, take 3 sips with them, otherwise you have to do it alone",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Lucky you, take 2 sips",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Take 2 sips if your name is $",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "No punishment if $ is sitting next to you",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Take 4 mini sips",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Take 3 sips if $ or $ is sitting next to you",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Take 2 sips or take 2 sips",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Take 3 sips or take 3 sips",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "You have won, take 3 sips",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "twist"
+  },
+
+  {
+    "text": "Choose 2 people who may take 3 sips together",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "The person to your left may take 3 sips",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "The person to your right may take 3 sips",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Could be worse, 4 sips",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Kindness test: either you take 3 sips or everyone else has to take 3 sips",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Pee your pants or take 3 sips",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Take 4 sips or take 4 sips",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "If you think pineapple belongs on pizza, take 3 sips",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "You take 3 sips now, wallah",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Take 3 sips like a good doggo",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "The person to your right may give you 3 sips",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "4 small sips for you and someone of your choice",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Be social, the person who is on their phone the most during this game takes 3 sips",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "If you think you're hot, take a shot",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Take 3 sips and then say 'woof' like a good doggo. Otherwise take a shot",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Be a man and take 3 sips, so ladies you're lucky",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "twist"
+  },
+
+  {
+    "text": "The person with the lowest IQ has to take a shot. If they disagree, they may take 2 shots",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Take a shot with your eyes closed, the rest may choose what it is",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Peeing is forbidden, the person who last went to the toilet has to take 1 shot",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Play a 1-in-3 with the person to your right, if you say the same number the person to your left has to take a shot",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "All women take 4 sips, if you look like a woman, you too.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink 6 sips in a row without putting down your glass.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink half a glass in a maximum of 20 seconds.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink 3 big sips from the glass of the person to your left (only with permission).",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink 5 sips, unless you're a little bitch",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink 4 sips while standing on one leg. Or take a shot",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink 4 sips, it could be worse.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Take a shot, the person who screwed you over the most today has to join you",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink half a glass with your non-dominant hand.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink half of your glass",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "It must be your birthday, because you may give away a shot.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "It must be your birthday, because you may take a shot.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "twist"
+  },
+
+  {
+    "text": "Lucky you, you may draw a straw. Or drink your glass empty",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink one player's glass empty, your choice",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink your whole glass empty, unless your name is $",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink a full glass while jumping on the spot. Unless you're sitting comfortably, then you may also just take 2 shots",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink a glass empty in less than 10 seconds.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "I think it's your birthday, because you may choose 1 person who has to drink their glass empty",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Finish your glass with your non-dominant hand.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Let the group make you a mixed drink; drink that glass completely empty.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink someone else's glass completely empty.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "You might be lucky... Play rock, paper, scissors with the person to your right. If you win, drink a glass of water; if you lose, take 2 shots",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Finish your glass while the group counts down from 15.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Drink a full glass empty after a group cheers with everyone.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "Finish your glass without putting it down in between.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "The doctor is calling, you will need a new liver tomorrow. Take 2 shots",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "It could be worse, drink your glass almost empty, leave a pinky amount",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "This is the worst one I think, take 3 shots",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+  {
+    "text": "How sweet are your friends, the person to your right decides whether you have to finish your glass",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "twist"
+  },
+
+  {
+    "text": "The smallest person takes 1 sip",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "The tallest person takes 1 sip",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone who likes $ takes 1 sip",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone except $ takes 1 sip",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "The biggest slut of the group may take 1 sip",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "The person who talks the loudest may take 1 sip",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "1 sip for the person with the longest hair",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "2 sips for the person to your right",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ may take 2 sips with someone of their choice",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ and $, cheers and take 2 sips",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone with laces takes 1 sip.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "The person with the shortest first name takes 1 sip.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Anyone who has had coffee today takes 1 sip.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone wearing a ring or bracelet takes 1 sip.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "The person to the left of $ takes 1 sip.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Anyone who has already yawned takes 1 sip.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever laughed most recently takes 1 sip.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone wearing a dark top takes 1 sip.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "The youngest player takes 1 sip.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Anyone who has a pet takes 1 sip.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Anyone who used an emoji in their last message takes 1 sip.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone wearing white shoes takes 1 sip.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever had their birthday most recently takes 1 sip.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Both to the left and right of $ take 1 sip each.",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Anyone who has ever been late for a date takes 1 sip (be honest!).",
+    "severity": 1,
+    "type": "drinken",
+    "sub": "target"
+  },
+
+  {
+    "text": "Take 2 sips if your name is not $",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "The last person who went to the toilet takes 2 sips",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "People with glasses take 2 sips (sunglasses count)",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "To the left of $ and to the right of $ take 2 sips",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone wearing a watch takes 2 sips",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "The youngest player takes 2 sips",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone with glasses (sunglasses count) takes 2 sips.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Anyone who has worked out today takes 2 sips.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "The person with the oldest phone takes 2 sips.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone with an iPhone case takes 2 sips.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ chooses a colour; everyone wearing it takes 2 sips.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Anyone who was late for something today takes 2 sips.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "The tallest player takes 2 sips.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone wearing a watch takes 2 sips.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever showered most recently takes 2 sips (we trust you).",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone wearing patterned socks takes 2 sips.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ points at someone with the same initial: both take 2 sips.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever has the most keys in their pocket or bag takes 2 sips.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone whose lockscreen is a photo of themselves takes 2 sips.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever is sitting furthest from the door takes 2 sips.",
+    "severity": 2,
+    "type": "drinken",
+    "sub": "target"
+  },
+
+  {
+    "text": "Everyone who has been stressed today takes 3 sips (be honest)",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever has the most notifications on their phone takes 3 sips",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever can whistle the loudest may give out 3 sips; otherwise take them yourself",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ chooses someone who takes 3 sips",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone wearing a hoodie or sweater takes 3 sips",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever has the most apps open takes 3 sips",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Anyone who has ever repeated a year at school takes 3 sips.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever said 'sorry' most recently takes 3 sips.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ chooses a category (e.g. 'fruit'); anyone who can't name something takes 3 sips.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Anyone who bought something online today takes 3 sips.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "The person or people with the most unread messages take 3 sips.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ chooses someone; they point at someone else; both take 3 sips.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone wearing flip-flops or sandals takes 3 sips.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever can blink fastest gives out 3 sips; otherwise take them yourself.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Anyone with a photo of their pet in their last 20 photos takes 3 sips.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Anyone who has ever changed their name on socials takes 3 sips.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ and the person opposite them each take 3 sips.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever can say a tongue twister fastest without mistakes gives out 3 sips; otherwise take 3 yourself.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Anyone who has ever been ghosted takes 3 sips (stay strong).",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever has the most open tabs takes 3 sips.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "To the left of $ takes 2 sips and may give 1 away.",
+    "severity": 3,
+    "type": "drinken",
+    "sub": "target"
+  },
+
+  {
+    "text": "Everyone with laces takes 4 sips",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "The player sitting closest to the door takes 4 sips",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone who was late for something today takes 4 sips",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ gives 4 sips to two different people (split them)",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever has the most unread messages takes 4 sips",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone wearing a dark top takes 4 sips",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Anyone who dropped something today takes 4 sips.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ points at two people: share 4 sips between you.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever speaks the most languages takes 4 sips (show-off).",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone with notifications on for news apps takes 4 sips.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "The last person to pick up their phone gives out 4 sips; otherwise take them yourself.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ chooses an emoji; whoever uses it most in their top 5 takes 4 sips.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone with a piercing takes 4 sips.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever can say the alphabet backwards fastest gives out 4 sips; otherwise take 4 yourself.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "The player with the most kilometres on their last trip (public transport/car) takes 4 sips.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone whose phone battery is under 20% takes 4 sips (powerbank?).",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ and the person with the same shoe colour each take 4 sips.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever hits snooze the most (honour system) takes 4 sips.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone who has a nickname in the group takes 4 sips.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "The player sitting closest to the door takes 4 sips.",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ chooses someone; they choose someone else: 4 sips between you (split them).",
+    "severity": 4,
+    "type": "drinken",
+    "sub": "target"
+  },
+
+  {
+    "text": "Whoever had their birthday most recently takes 1 shot or 6 sips",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ points at one person: they take 1 shot (or drink their glass to halfway)",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone with an Apple device takes 5 sips; everyone else 1 shot",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "The tallest and the shortest cheers; both take 5 sips",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever can shout 'cheers' the loudest gives out 6 sips; otherwise take them yourself",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever has the most followers on socials takes 1 shot",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever has the most followers on socials takes 1 shot or 6 sips.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ points at one person: they take 1 shot (or 6 sips).",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone with an Apple device takes 6 sips; Android users take 3 sips (sorry/not sorry).",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "The tallest and the shortest cheers: both take 6 sips.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever can shout 'CHEERS!' the loudest gives out 6 sips; otherwise take 6 yourself.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ picks a hand: everyone who guessed 'right' and was wrong takes 6 sips.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone with more than 30,000 photos in their gallery takes 6 sips (camera roll chaos).",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever sent the most recent voice message takes 6 sips.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ chooses 'even' or 'odd'; everyone whose birth day matches takes 6 sips.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "The first person to sneeze within 10 seconds escapes; the rest take 6 sips.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone who has ever unfollowed an ex takes 6 sips.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "$ and the person with the same last name initial each take 6 sips.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever has visited the most countries takes 1 shot (or 6 sips).",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Everyone who wants (or has) a tattoo takes 6 sips.",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+  {
+    "text": "Whoever said 'I love you' most recently takes 1 shot (love makes you thirsty).",
+    "severity": 5,
+    "type": "drinken",
+    "sub": "target"
+  },
+
+  {
+    "text": "Which Smurf suits you best, for example Brainy Smurf?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What is the most expensive thing you've ever bought?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What's the first thing you'd do if you won the lottery?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Which year in your life did you like most, e.g. 2018?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What is your worst trait?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "How many hours a day are you on your phone?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What do you want to be later?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Where would you like to live later?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What is your favourite series?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What is your favourite movie?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+
+  {
+    "text": "Do you ever skip a day of showering?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Would you say something if someone smells like sweat?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "When was the last time you lied?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "When was the last time you cried?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What is your biggest fear?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Do you have a hidden talent?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Have you ever broken the law?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "$ and $ are fighting, who do you think started it?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "How much money have you earned this month?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "How many relationships have you had?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+
+  {
+    "text": "What is an unpopular opinion you secretly have?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Would you kiss someone you don't like for €1000?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Who do you think is more attractive, $ or $?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Why did your last relationship end?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Have you ever stolen something and what was it?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Would you hit $ for a free drink?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Have you ever cheated?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Who is smarter, $ or $?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Who do you think you would beat in a fight?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "$ or $. Who would you miss the least if they left right now?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+
+  {
+    "text": "Where do you most like to be touched?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What do you find the most exciting trait in someone?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What is the hottest dream you've ever had?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Who in this room would you most like to kiss?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What is your favourite foreplay?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What is the most romantic thing you've ever done?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What is your ultimate guilty pleasure in bed?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What would you do if someone you like kissed you right now?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What is the most intimate photo on your phone?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What clothing do you find most attractive on someone?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+
+  {
+    "text": "What is your ultimate sexual fantasy?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What is the most exciting place where you've ever had sex?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Who in this room would you choose for a one-night stand?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What is something you still want to try in bed?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What is the hottest memory you have?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "Are you more dominant or submissive?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "How many sexual partners have you had?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What is your favourite position?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What is your biggest turn-on?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+  {
+    "text": "What do you dream about during a horny dream?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "simple"
+  },
+
+  {
+    "text": "Do you think love at first sight really exists?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think flirting is okay if you're in a relationship?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think jealousy can be healthy?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Would you date someone who is your boss?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think men and women can really be just friends?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think social media ruins relationships?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you always have to be honest about what you feel?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Would you date someone who is still in contact with an ex?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think love is more important than sex?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Could you have a relationship with someone who lives far away?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+
+  {
+    "text": "Would you cheat if nobody would ever find out?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think porn affects a relationship?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Would you date someone who already has children?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think sex on the first date is okay?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Would you ever be open to an open relationship?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think love can exist without sex?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think men are more emotional than they show?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Would you ever date someone for money?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think romance still exists?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think looks are more important than character?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+
+  {
+    "text": "Do you think people are made for monogamy?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think sex gets better with love?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Would you forgive someone who cheated on you?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think flirting through apps is overrated?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think women should be just as open about sex as men?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Would you ever want to try a threesome?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think sex without love is empty?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Would you rather be amazing in bed or the perfect partner?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think open relationships work?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think fantasising about someone else is cheating?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+
+  {
+    "text": "Would you take part in a swingers night?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think fetishes are normal?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Would you ever send a sext to someone in this group?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think people are too prudish about sex?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think dirty talk belongs in sex?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Would you date someone with a strong kink?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think porn gives a realistic image of sex?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Would you ever seduce someone who is actually off limits?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think you're good in bed?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think sexual fantasies should be shared with your partner?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+
+  {
+    "text": "Would you ever record something sexual with your partner?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think everyone should be able to share their sexual preferences?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think you can really seduce someone without words?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think flirting is always a form of desire?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think love and sex can exist separately?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Would you end a relationship if the sex is bad?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think you are more open about sex than others?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Would you have a one-night stand with someone from the group?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Do you think you're good at seducing?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+  {
+    "text": "Would you ever cheat purely out of lust?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "hot_takes"
+  },
+
+  {
+    "text": "What makes you happy on an ordinary day?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Who can always make you laugh?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What do you value most in a partner?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What is your favourite childhood memory?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What are you most proud of?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Who do you trust most in your life?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What is your favourite trait about yourself?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "When was the last time you helped someone?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "When did you last feel happy?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What small gesture always touches you?",
+    "severity": 1,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+
+  {
+    "text": "When did you last feel truly sexy?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What do you find attractive about yourself?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What is the sweetest touch you've ever received?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "When did you feel most at ease with someone?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What do you find more important: emotional or physical connection?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "When did you last feel butterflies in your stomach?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What is your ideal type in terms of personality?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What do you find the nicest thing about being in love?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Who in this room do you trust the most?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What is your perfect morning with someone you like?",
+    "severity": 2,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+
+  {
+    "text": "When was the last time you kissed someone?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What is your most romantic memory?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "When did you feel most desired?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "With whom do you feel the strongest chemistry?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What do you find the most exciting part of intimacy?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What is your favourite place to be touched?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "When did you feel most connected to someone?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What is the sweetest kiss you've ever received?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What makes someone irresistible to you?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What is your ultimate way of flirting?",
+    "severity": 3,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+
+  {
+    "text": "What is the most exciting thing you've ever experienced in bed?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What is your biggest sexual fantasy?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Who in this room would you most like to have in bed?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What do you find most arousing during sex?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What is the hottest compliment you've ever received?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What is your ultimate turn-off in bed?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Who has surprised you the most in the bedroom?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What is your favourite moment after sex?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "When was your first time and how was it?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What do you find more important: passion or trust?",
+    "severity": 4,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+
+  {
+    "text": "What is the most extreme thing you have ever done sexually?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "Who would you choose for a secret night together?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What is the dirtiest thing anyone has ever said to you (that you liked)?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What is the longest sex session you have ever had?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What is your biggest turn-on in someone?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What would you still like to try but don't dare to?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "When did you have your first orgasm?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What is your favourite position?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What is your biggest sexual secret?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+  {
+    "text": "What is your ultimate 'I can't believe I did this' moment?",
+    "severity": 5,
+    "type": "waarheid",
+    "sub": "personal"
+  },
+
+  {
+    "text": "Give a high-five to everyone in the group.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Make the craziest facial expression you can think of.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Dance for 5 seconds without music.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Give three compliments to three different people.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Tell a lame joke with a serious face.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Imitate an animal and let the group guess which animal it is.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Do a flip, if you can",
+    "severity": 1,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Do 10 squats while you sing a song.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Say the alphabet backwards, or do three push-ups if you fail.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Act like a robot until the next player is up.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+
+  {
+    "text": "Act as if you're declaring your love to someone in the group.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Let someone else 'style' your hair for 30 seconds.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Do a victory dance for 15 seconds.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Let someone pick a random word and make a rap about it.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Sing a children's song as seriously as possible.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Act like a news anchor for 10 seconds.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Let someone throw something at you and you have to guess what it is.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Make a funny face and hold it for 10 seconds.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Imitate someone in the group, the rest have to guess who it is.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+
+  {
+    "text": "Give a short speech as if you're winning an award.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Imitate someone from the group as well as you can.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Do a dance move nobody expects.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Let someone use your hands to eat or drink something.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Tell an embarrassing story about yourself.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Use a cheesy pickup line on someone in the group.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Sing a song while looking at the person next to you.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Let someone pick a random TikTok dance that you have to do.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+
+  {
+    "text": "Kiss the air as if you're in a movie.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Dance sensually for 10 seconds with an imaginary partner.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Whisper something flirty in the ear of the person to your left.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Act as if you're declaring your love to someone in the group.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Do a 5-second slow-motion dance.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Sing a love song as if you mean it.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Imitate a romantic movie kiss without touching anyone.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Dance with someone as if it's your first date.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Strike a flirty pose and say 'do you come here often?'.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Flirt with the camera as if you're in a music video.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+
+  {
+    "text": "Give a seductive look to someone in the group.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Give a compliment in a sexy way.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Look someone deeply in the eyes for 10 seconds without laughing.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Whisper your favourite word in a seductive tone.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Dance to a sensual song that someone else chooses.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Kiss someone on the cheek or give an air kiss instead.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Act like you're starting a striptease for 10 seconds (keep it playful).",
+    "severity": 5,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Sing a sultry song while looking at someone.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Dance close to someone without touching them.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+  {
+    "text": "Act like you're trying to seduce someone in 10 seconds.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "warm_up"
+  },
+
+  {
+    "text": "Act like an animal chosen by the group.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Speak in rhymes for 1 minute.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Sing a song in opera style.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Act like a drunk person.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Tell a joke so bad that it becomes funny.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Read a random line from your phone as if it's poetry.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Strike your funniest pose and hold it for 5 seconds.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Do a TikTok dance someone else chooses.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Say something romantic in an angry voice.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Do a slow-motion fight.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "funny"
+  },
+
+  {
+    "text": "Sing your favourite song with your mouth full of water.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Let someone choose a random word and use it 5 times in one sentence.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Act like a celebrity on the red carpet.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Let the group imitate your laugh.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Do a 10-second interpretive dance about pizza.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Speak with a British accent for 2 minutes.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Read a text message from your phone in a dramatic tone.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Imitate the person to your right.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Let someone use your hand to take a drink.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Say 'I am amazing' 5 times with different emotions.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "funny"
+  },
+
+  {
+    "text": "Act like an angry cat.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Do a freestyle rap about the person to your left.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Do a robot dance in slow motion.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Say a random sentence with the word 'sausage' in it.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Imitate a celebrity while sipping your drink.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Tell a story that ends with a bad joke.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Do a 15-second solo conga line.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Speak in a secret language for 30 seconds.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Act out a dramatic 'I love you' scene.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Do the chicken dance for 10 seconds as if it's a serious performance.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "funny"
+  },
+
+  {
+    "text": "Flirt with someone in an overly dramatic way.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Act like you're filming a sexy toothpaste commercial.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Let someone throw something at you; you have to guess what it is.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Say something naughty in an overly romantic tone.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Tell an embarrassing story as if it was a heroic deed.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Act like a cartoon character for 15 seconds.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Look at someone seductively for 5 seconds and say 'hey you'.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Dance with an object as if it's your date.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Act like you just won an Oscar and thank your ex.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Give someone in the room an over-the-top compliment.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "funny"
+  },
+
+  {
+    "text": "Do a sexy dance for 10 seconds (keep it funny).",
+    "severity": 5,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Imitate someone who thinks they can flirt amazingly.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Act out a short love scene with an imaginary partner.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Whisper a 'secret' into the air in a sensual tone.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Say your favourite swear word in a sexy way.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Act like you're trying to seduce someone with a joke.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Dance to a song you would normally never dare to.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Do a slow-motion kissing scene with the air.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Give a dramatic break-up speech to a plant.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "funny"
+  },
+  {
+    "text": "Say something that sounds like a compliment but isn't.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "funny"
+  },
+
+  {
+    "text": "Try to touch your nose with your tongue.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Let someone control your hands for 20 seconds.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Take a sip without using your hands.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Walk backwards for 10 seconds as if it's normal.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Make animal sounds until someone guesses which animal it is.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Eat a small bite as if it's the tastiest thing ever.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Make a weird laugh and keep it up for 10 seconds.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Look at someone for 10 seconds without blinking.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Talk like an alien for 15 seconds.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Put your socks on your hands and act like they are puppets.",
+    "severity": 1,
+    "type": "doen",
+    "sub": "weird"
+  },
+
+  {
+    "text": "Turn one piece of clothing inside out and wear it for 3 minutes.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Let someone else decide how you move for 1 minute.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Eat something with chopsticks (or use forks as drumsticks).",
+    "severity": 2,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Sing the national anthem of a made-up country.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Use an object as if it's a microphone.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Talk to an object for 30 seconds as if it's alive.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Act like a vampire seducing someone.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Let someone give you a crazy hairstyle.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Act like an animal that only makes 'sexy' sounds.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Talk for 15 seconds like a movie villain.",
+    "severity": 2,
+    "type": "doen",
+    "sub": "weird"
+  },
+
+  {
+    "text": "Let someone judge your best 'flirt move'.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Do a dance as if you're in slow motion in a rainstorm.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Say a random word so many times that it loses its meaning.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Do a seductive catwalk walk for 10 seconds.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Talk for 15 seconds in a sultry voice.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Act out a movie kiss without touching anyone.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Play air guitar for 10 seconds in a sexy way.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Let someone decide which body part you have to move.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Strike a 'model pose' for 5 seconds.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Say something random with the word 'love' in it.",
+    "severity": 3,
+    "type": "doen",
+    "sub": "weird"
+  },
+
+  {
+    "text": "Do a sexy dance move (keep it funny).",
+    "severity": 4,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Let someone draw something on your forehead with their finger.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Act like you're shooting a perfume commercial.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Let someone throw something at you; you have to guess what it is",
+    "severity": 4,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Sing a love song to someone in the room.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Act like an animal trying to flirt.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Do a dance for 10 seconds without using your hands.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Let someone choose a sentence that you have to say sensually.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Act like you're a supermodel who slips.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Talk for 10 seconds as if you're trying to seduce someone.",
+    "severity": 4,
+    "type": "doen",
+    "sub": "weird"
+  },
+
+  {
+    "text": "Give $ a lap dance.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Act like you're seducing someone with only eye contact.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Whisper a compliment loud enough for everyone to hear.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Do a 5-second slow dance with someone.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Let someone throw something at you; you have to guess what it is.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Sing a sexy line from a random song.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Act for 5 seconds as if you're in a steamy music video.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Let someone judge your 'flirty look'.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Act for 10 seconds as if you're getting ready for a date.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "weird"
+  },
+  {
+    "text": "Act out an 'I love you' scene in the most over-the-top way.",
+    "severity": 5,
+    "type": "doen",
+    "sub": "weird"
+  }
+]

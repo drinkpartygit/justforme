@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bondito - Party Game</string>
+    <string name="title_activity_main">Bondito - Party Game</string>
+    <string name="package_name">com.mvz.bondito_mostlikelyto</string>
+    <string name="custom_url_scheme">com.mvz.bondito_mostlikelyto</string>
+</resources>
